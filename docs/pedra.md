@@ -1,0 +1,1 @@
+<p>Pedra ganha de tesoura</p>

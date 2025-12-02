@@ -1,0 +1,1 @@
+<p>Papel ganha de pedra</p>

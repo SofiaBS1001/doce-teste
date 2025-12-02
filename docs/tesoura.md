@@ -1,0 +1,1 @@
+<p>Tesoura ganha de papel</p>
